@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>Ranked Map — Tournament Operator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="operator-page">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="operator-topbar">
+    <a class="brand" href="operator.html"><span class="brand-mark">R</span><span>RANKED<span class="brand-light">/MAP</span></span></a>
+    <div class="operator-page-title"><span class="live-dot"></span> TOURNAMENT OPERATOR DESK</div>
+    <div class="operator-top-actions">
+      <span class="screen-connection" id="screenConnection">SCREEN NOT CONNECTED</span>
+      <button class="operator-reset top-reset" id="resetGacha" type="button">↺ RESET</button>
+      <button class="open-screen" id="openScreen">OPEN LIVE SCREEN <span>↗</span></button>
+    </div>
+  </header>
+  <main class="operator-workspace">
+    <section class="operator-console">
+      <div class="console-heading"><p class="eyebrow">RANKED MAP BROADCAST</p><h1>LIVE CONTROL</h1><p>Start the map spin, then pick the result while it turns.</p></div>
+      <div class="operator-mode-tabs" role="tablist" aria-label="Broadcast mode">
+        <button class="operator-mode active" id="gachaMode" role="tab" aria-selected="true">01 <span>MAP GACHA</span></button>
+        <button class="operator-mode" id="ingameMode" role="tab" aria-selected="false">02 <span>IN-GAME MAP</span></button>
+      </div>
+      <section class="operator-control-card" id="gachaControls" aria-label="Map gacha controls">
+        <div class="control-heading"><div><small>TEAM-CONTROLLED REVEAL</small><h2>MAP GACHA</h2></div><span class="control-symbol">✦</span></div>
+        <button class="operator-primary" id="startGacha">START SPIN <span>↗</span></button>
+        <label for="gachaSelect">PICK THE MAP WHILE IT SPINS</label>
+        <select id="gachaSelect" disabled></select>
+        <p class="operator-hint" id="gachaHint">The screen waits here until the team starts. During one spin, choose the result map.</p>
+      </section>
+      <section class="operator-control-card hidden" id="mapControls" aria-label="In-game map controls" hidden>
+        <div class="control-heading"><div><small>CONFIRM THE MATCH RESULT</small><h2>IN-GAME MAP</h2></div><span class="control-symbol">◈</span></div>
+        <label for="mapSelect">SELECT THE MAP PLAYED IN GAME</label>
+        <select id="mapSelect"></select>
+        <button class="operator-primary" id="applyMap">SHOW IN-GAME MAP <span>↗</span></button>
+        <p class="operator-hint">This mode displays the actual map reported by the tournament team.</p>
+      </section>
+      <div class="operator-preferences">
+        <span class="eyebrow">SCREEN OPTIONS</span>
+        <button id="motionToggle" aria-pressed="false"><span>◉</span> MOTION</button>
+        <button id="audioToggle" aria-pressed="false"><span>♫</span> AUDIO</button>
+        <button id="fullscreenToggle"><span>⛶</span> SCREEN FULLSCREEN</button>
+      </div>
+    </section>
+    <aside class="operator-guide">
+      <p class="eyebrow">ON-AIR WORKFLOW</p><h2>READY FOR LIVE</h2>
+      <ol>
+        <li><b>Open Live Screen</b><span>Keep the new screen window as your OBS capture source.</span></li>
+        <li><b>Choose a mode</b><span>Controls stay on this operator page; the live screen stays clean.</span></li>
+        <li><b>Start, then pick</b><span>Start one gacha lap, then select its result while the cards spin.</span></li>
+      </ol>
+      <div class="operator-warning"><span>LOCAL OPERATOR</span><p>This static setup connects the two windows on the same browser session. It does not include team accounts or remote access.</p></div>
+    </aside>
+  </main>
+  <script src="script.js?v=spin-flow-2"></script>
+</body>
+</html>

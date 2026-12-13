@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>Ranked Map Update — Season Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="screen-output">
+  <div class="grain" aria-hidden="true"></div>
+  <main class="experience" id="experience">
+    <section class="stage" id="stage">
+      <div class="stage-backdrop" id="stageBackdrop"></div>
+      <div class="stage-lines" aria-hidden="true"></div>
+      <div class="screen-transition" id="screenTransition" aria-hidden="true"></div>
+      <div class="screen-standby" id="screenStandby"><span class="live-dot"></span><p>RANKED MAP PRESENTATION</p><strong>WAITING FOR OPERATOR</strong><small>OPEN THE OPERATOR PAGE TO CONTROL THIS SCREEN</small></div>
+      <div class="stage-head"><span class="eyebrow"><i class="live-dot"></i> BATTLEFIELD INTELLIGENCE</span><span class="chapter" id="chapter">FIELD REPORT&nbsp; / &nbsp;01</span></div>
+      <section class="gacha-view" id="gachaView" aria-label="Tournament-selected map reveal" aria-hidden="true">
+        <div class="gacha-title gacha-video"><video id="gachaVideo" src="assets/videos/claude-prime.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Claude Prime Mobile Legends animation"></video><span id="gachaStatus" class="gacha-status-hidden">WAITING FOR TEAM SELECTION</span></div>
+        <span class="gacha-spin-pointer" id="spinPointer" aria-hidden="true"></span>
+        <div class="gacha-grid" id="gachaGrid"></div>
+        <div class="gacha-footer"><span>SELECTED MAP <b id="gachaNumber">—</b></span><strong id="gachaResult">WAITING FOR OPERATOR</strong></div>
+      </section>
+      <div class="visual-wrap" id="visualWrap">
+        <div class="visual-halo"></div>
+        <div class="visual-art" id="visualArt" aria-hidden="true"></div>
+        <div class="visual-caption"><span id="visualLabel">OBJECTIVE / OUTER LANE</span><span class="coords">14° 22' N&nbsp; · &nbsp;08° 41' E</span></div>
+      </div>
+      <div class="feature-copy" id="featureCopy">
+        <div class="feature-index"><span id="featureIndex">01</span><i></i><span>04</span></div>
+        <p class="eyebrow" id="featureKicker">ECONOMY REWORK&nbsp; / &nbsp;01</p>
+        <h2 id="featureTitle">GOLDEN<br><em>TURRET</em></h2>
+        <p class="tagline" id="featureTagline">DESTROY TURRET. EARN MORE GOLD.</p>
+        <p class="description" id="featureDescription"></p>
+        <div class="feature-foot"><span><b class="status-dot"></b> SYSTEM MODIFIED</span><span id="featureType">MAP MECHANIC&nbsp; / &nbsp;ECONOMY</span></div>
+      </div>
+      <div class="stage-bottom"><span>RANKED MAP UPDATE <b>—</b> LIVE BRIEFING</span><div class="progress-track"><span id="progressBar"></span></div><span id="counter">01 <i>/</i> 04</span></div>
+    </section>
+
+  </main>
+  <script src="screen.js?v=spin-flow-2"></script>
+</body>
+</html>

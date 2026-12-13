@@ -1,0 +1,19 @@
+MLBB gameplay image sources
+
+Images are actual Mobile Legends: Bang Bang game visuals used for this local presentation.
+Original image URLs and the page where each image appeared:
+
+Golden Turret
+https://blooing.com/wp-content/uploads/2026/09/golden-turret-mlbb-blooing-1024x576.png
+
+Healing Turtle
+https://blooing.com/wp-content/uploads/2026/09/healing-turtle-mlbb-blooing-1024x576.png
+
+Flying Cloud
+https://blooing.com/wp-content/uploads/2026/09/flying-cloud-mlbb-blooing-1024x576.png
+
+Revealing Wisps
+https://blooing.com/wp-content/uploads/2026/09/revealing-wisp-new-map-change-mlbb-2026-blooing-1024x576.png
+
+Article with feature descriptions and images:
+https://blooing.com/new-mlbb-map-changes-2026/
